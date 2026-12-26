@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HESAM</title>
+
+    <style>
+       body {
+    margin: 0;
+    min-height: 100vh;
+    background-image: url("background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+       * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-image: url("background.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+        }
+
+        .contact-button {
+            position: fixed;
+            top: 82%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+
+            background: linear-gradient(135deg, #180000, #650000);
+            color: white;
+            border: 2px solid red;
+            border-radius: 15px;
+
+            padding: 14px 35px;
+            font-size: 22px;
+            font-weight: 900;
+            letter-spacing: 1px;
+
+            cursor: pointer;
+            box-shadow: 0 0 20px red;
+            transition: 0.3s;
+        }
+
+        .contact-button:hover {
+            background: red;
+            color: black;
+            box-shadow: 0 0 35px red;
+            transform: translate(-50%, -50%) scale(1.08);
+        }
+
+        #contact {
+            display: none;
+            position: fixed;
+            top: 90%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: #100000;
+            border: 2px solid red;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 0 20px red;
+            min-width: 220px;
+        }
+
+        #contact a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        #contact a:hover {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button class="contact-button" onclick="showContact()">
+        ♛ ارتباط با من ♛
+    </button>
+
+    <div id="contact">
+        <a href="https://t.me/HESAMVOIDOFFICIAL" target="_blank">
+            TELEGRAM
+        </a>
+
+        <a href="https://rubika.ir/HESAMVOIDOFFICIAL" target="_blank">
+            RUBIKA
+        </a>
+    </div>
+
+    <script>
+        function showContact() {
+            const box = document.getElementById("contact");
+
+            if (box.style.display === "block") {
+                box.style.display = "none";
+            } else {
+                box.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>
